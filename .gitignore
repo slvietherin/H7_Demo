@@ -1,0 +1,19 @@
+build
+mx.scratch
+!.settings
+
+# 编辑器/IDE
+.vscode/
+.idea/
+.clang
+
+# 日志
+logs
+*.log
+
+# 临时文件
+tmp/
+temp/
+
+# 系统文件
+Thumbs.db
